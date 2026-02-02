@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tozalash Texnikasi - Tech House</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./CSS/JavaScript/style.css">
+</head>
+<body>
+    <!-- Top Header (Desktop Only) -->
+    <div class="top-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="header-contact">
+                        <span><i class="fas fa-phone"></i> +998 71 123 45 67</span>
+                        <span class="ms-3"><i class="fas fa-envelope"></i> info@techhouse.uz</span>
+                    </div>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="contact.html" class="header-link">Do'konlarimiz</a>
+                    <a href="membership.html" class="header-link ms-3">A'zolik</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-house-laptop"></i>
+                    <span>Tech House</span>
+                </a>
+
+                <div class="catalog-dropdown">
+                    <button class="catalog-btn" id="catalogBtn">
+                        <i class="fas fa-bars"></i>
+                        Katalog
+                    </button>
+                    <div class="catalog-menu" id="catalogMenu">
+                        <a href="oshxona.html" class="catalog-item">
+                            <i class="fas fa-utensils"></i>
+                            <span>Oshxona jihozlari</span>
+                        </a>
+                        <a href="tozalash.html" class="catalog-item">
+                            <i class="fas fa-broom"></i>
+                            <span>Tozalash texnikasi</span>
+                        </a>
+                        <a href="isitish-sovutish.html" class="catalog-item">
+                            <i class="fas fa-temperature-high"></i>
+                            <span>Isitish va Sovutish</span>
+                        </a>
+                        <a href="shaxsiy-parvarish.html" class="catalog-item">
+                            <i class="fas fa-wind"></i>
+                            <span>Shaxsiy parvarish</span>
+                        </a>
+                        <a href="smart-home.html" class="catalog-item">
+                            <i class="fas fa-home"></i>
+                            <span>Aqlli uy jihozlari</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-links">
+                    <a href="index.html">Bosh sahifa</a>
+                    <a href="products.html">Mahsulotlar</a>
+                    <a href="promotions.html">Aksiyalar</a>
+                    <a href="contact.html">Bog'lanish</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="search-btn" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <span class="visually-hidden">Qidirish</span>
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="favorites.html" class="icon-btn">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge" id="favCount">0</span>
+                    </a>
+                    <a href="cart.html" class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Savat</span>
+                        <span class="badge" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation (Bootstrap) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top navbar2">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-house-laptop text-primary"></i>
+                <strong>Tech House</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMobile">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMobile">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home"></i> Bosh sahifa
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-bars"></i> Katalog
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="oshxona.html"><i class="fas fa-utensils"></i> Oshxona jihozlari</a></li>
+                            <li><a class="dropdown-item active" href="tozalash.html"><i class="fas fa-broom"></i> Tozalash texnikasi</a></li>
+                            <li><a class="dropdown-item" href="isitish-sovutish.html"><i class="fas fa-temperature-high"></i> Isitish va Sovutish</a></li>
+                            <li><a class="dropdown-item" href="shaxsiy-parvarish.html"><i class="fas fa-wind"></i> Shaxsiy parvarish</a></li>
+                            <li><a class="dropdown-item" href="smart-home.html"><i class="fas fa-home"></i> Aqlli uy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">
+                            <i class="fas fa-box"></i> Mahsulotlar
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="promotions.html">
+                            <i class="fas fa-tags"></i> Aksiyalar
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-phone"></i> Bog'lanish
+                        </a>
+                    </li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="favorites.html" class="btn btn-outline-danger position-relative">
+                        <i class="fas fa-heart"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                    </a>
+                    <a href="cart.html" class="btn btn-primary position-relative">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <div class="page-icon">
+                    <i class="fas fa-broom"></i>
+                </div>
+                <h1>Tozalash Texnikasi</h1>
+                <p>Yuqori sifatli tozalash texnikasi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <p class="text-muted" id="productCount">Yuklanmoqda...</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <select class="form-select w-auto d-inline-block" aria-label="Mahsulotlarni saralash" onchange="sortCategoryProducts(this.value)">
+                        <option value="popular">Mashhur</option>
+                        <option value="price-asc">Narx: Arzondan Qimmatga</option>
+                        <option value="price-desc">Narx: Qimmatdan Arzonga</option>
+                        <option value="rating">Reyting bo'yicha</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="row g-4" id="categoryProducts"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i class="fas fa-house-laptop"></i> Tech House
+                    </h5>
+                    <p>Yuqori sifatli maishiy texnikalar va professional xizmat.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-title">Havolalar</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="products.html">Mahsulotlar</a></li>
+                        <li><a href="contact.html">Bog'lanish</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">Bog'lanish</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +998 71 123 45 67</li>
+                        <li><i class="fas fa-envelope"></i> info@techhouse.uz</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal fade" id="productModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalProductName"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Yopish"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="modal-product-image" id="modalProductImage"></div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="modal-product-rating" id="modalProductRating"></div>
+                            <div class="modal-product-price" id="modalProductPrice"></div>
+                            <p class="modal-product-description" id="modalProductDescription"></p>
+                            <div class="modal-product-features">
+                                <h6>Xususiyatlari:</h6>
+                                <ul id="modalProductFeatures"></ul>
+                            </div>
+                            <div class="modal-actions">
+                                <button class="btn btn-primary btn-lg w-100 mb-2" onclick="addToCartFromModal()">
+                                    <i class="fas fa-shopping-cart"></i> Savatga qo'shish
+                                </button>
+                                <button class="btn btn-outline-danger w-100" onclick="toggleFavoriteFromModal()">
+                                    <i class="fas fa-heart"></i> Sevimlilar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Mahsulot qidirish</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Yopish"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" class="form-control form-control-lg" placeholder="Mahsulot nomini kiriting...">
+                        <button class="btn btn-primary" onclick="searchProducts()">
+                            <i class="fas fa-search"></i> Qidirish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./CSS/JavaScript/products-date.js"></script>
+    <script src="./CSS/JavaScript/script.js"></script>
+    <script src="./CSS/JavaScript/category.js"></script>
+    <script>
+        // Catalog dropdown
+        const catalogBtn = document.getElementById('catalogBtn');
+        const catalogMenu = document.getElementById('catalogMenu');
+        
+        if (catalogBtn && catalogMenu) {
+            catalogBtn.addEventListener('click', () => {
+                catalogMenu.classList.toggle('active');
+            });
+            
+            document.addEventListener('click', (e) => {
+                if (!catalogBtn.contains(e.target) && !catalogMenu.contains(e.target)) {
+                    catalogMenu.classList.remove('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>

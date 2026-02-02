@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kategoriyalar - Tech House</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./CSS/JavaScript/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header-top">
+        <div class="container">
+            <div class="row align-items-center py-2">
+                <div class="col-md-6">
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i> +998 71 123 45 67
+                        <i class="fas fa-envelope ms-3"></i> info@techhouse.uz
+                    </div>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="header-links">
+                        <a href="contact.html"><i class="fas fa-map-marker-alt"></i> Do'konlarimiz</a>
+                        <a href="membership.html" class="ms-3"><i class="fas fa-star"></i> A'zolik</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-house-laptop"></i> <strong>Tech House</strong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon">.</span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Bosh sahifa</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="categories.html">Kategoriyalar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Mahsulotlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="promotions.html">Aksiyalar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="membership.html">A'zolik</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Bog'lanish</a></li>
+                </ul>
+                <div class="navbar-icons">
+                    <a href="cart.html" class="btn btn-outline-primary me-2">
+                        <i class="fas fa-shopping-cart"></i> Savat <span class="badge bg-danger">0</span>
+                    </a>
+                    <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#searchModal">.
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     <nav class="navbar navbar-expand-lg bg-body-tertiary navbar2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+    <!-- Page Header -->
+    <section class="py-5" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container">
+            <div class="text-center text-white">
+                <h1 class="display-4 fw-bold">Mahsulot Kategoriyalari</h1>
+                <p class="lead">Barcha mahsulotlar va xizmatlar bir joyda</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Oshxona Jihozlari -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h4>Oshxona Jihozlari</h4>
+                        <p>Zamonaviy oshxona uchun barcha kerakli jihozlar</p>
+                        <ul class="list-unstyled text-start mt-3">
+                            <li><i class="fas fa-check text-success"></i> Mikserlar</li>
+                            <li><i class="fas fa-check text-success"></i> Elektr pechlar</li>
+                            <li><i class="fas fa-check text-success"></i> Blenderlar</li>
+                            <li><i class="fas fa-check text-success"></i> Mikroto'lqinli pechlar</li>
+                            <li><i class="fas fa-check text-success"></i> Choynak va qahva apparatlari</li>
+                        </ul>
+                        <a href="products.html" class="btn btn-primary w-100 mt-3">Ko'rish</a>
+                    </div>
+                </div>
+
+                <!-- Tozalash Texnikasi -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-broom"></i>
+                        </div>
+                        <h4>Tozalash Texnikasi</h4>
+                        <p>Uyingizni toza saqlash uchun qulay jihozlar</p>
+                        <ul class="list-unstyled text-start mt-3">
+                            <li><i class="fas fa-check text-success"></i> Changyutgichlar</li>
+                            <li><i class="fas fa-check text-success"></i> Bug'li tozalagichlar</li>
+                            <li><i class="fas fa-check text-success"></i> Robot changyutgichlar</li>
+                            <li><i class="fas fa-check text-success"></i> Pol yuvish mashinalari</li>
+                            <li><i class="fas fa-check text-success"></i> Oyna tozalagichlar</li>
+                        </ul>
+                        <a href="products.html" class="btn btn-primary w-100 mt-3">Ko'rish</a>
+                    </div>
+                </div>
+
+                <!-- Isitish va Sovutish -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-temperature-high"></i>
+                        </div>
+                        <h4>Isitish va Sovutish</h4>
+                        <p>Har qanday ob-havo sharoitida qulay muhit</p>
+                        <ul class="list-unstyled text-start mt-3">
+                            <li><i class="fas fa-check text-success"></i> Elektr isitgichlar</li>
+                            <li><i class="fas fa-check text-success"></i> Ventilyatorlar</li>
+                            <li><i class="fas fa-check text-success"></i> Konditsionerlar</li>
+                            <li><i class="fas fa-check text-success"></i> Havolatkichlar</li>
+                            <li><i class="fas fa-check text-success"></i> Namlagichlar</li>
+                        </ul>
+                        <a href="products.html" class="btn btn-primary w-100 mt-3">Ko'rish</a>
+                    </div>
+                </div>
+
+                <!-- Shaxsiy Parvarish -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h4>Shaxsiy Parvarish</h4>
+                        <p>O'zingizga g'amxo'rlik uchun zamonaviy qurilmalar</p>
+                        <ul class="list-unstyled text-start mt-3">
+                            <li><i class="fas fa-check text-success"></i> Fenlar</li>
+                            <li><i class="fas fa-check text-success"></i> Elektr ustaralari</li>
+                            <li><i class="fas fa-check text-success"></i> Soch to'g'rilagichlar</li>
+                            <li><i class="fas fa-check text-success"></i> Elektr cho'tkalar</li>
+                            <li><i class="fas fa-check text-success"></i> Manikür to'plamlari</li>
+                        </ul>
+                        <a href="products.html" class="btn btn-primary w-100 mt-3">Ko'rish</a>
+                    </div>
+                </div>
+
+                <!-- Aqlli Uy -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h4>Aqlli Uy Jihozlari</h4>
+                        <p>Uyingizni aqlli boshqarish tizimlari</p>
+                        <ul class="list-unstyled text-start mt-3">
+                            <li><i class="fas fa-check text-success"></i> Smart kolonkalar</li>
+                            <li><i class="fas fa-check text-success"></i> Wi-Fi rozetkalari</li>
+                            <li><i class="fas fa-check text-success"></i> Smart chiroglar</li>
+                            <li><i class="fas fa-check text-success"></i> Video eshik qo'ng'iroqlari</li>
+                            <li><i class="fas fa-check text-success"></i> Xavfsizlik kameralari</li>
+                        </ul>
+                        <a href="products.html" class="btn btn-primary w-100 mt-3">Ko'rish</a>
+                    </div>
+                </div>
+
+                <!-- Qo'shimcha Xizmatlar -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h4>Qo'shimcha Xizmatlar</h4>
+                        <p>Professional o'rnatish va ta'mirlash xizmatlari</p>
+                        <ul class="list-unstyled text-start mt-3">
+                            <li><i class="fas fa-check text-success"></i> Bepul o'rnatish</li>
+                            <li><i class="fas fa-check text-success"></i> Kafolat ta'mirlash</li>
+                            <li><i class="fas fa-check text-success"></i> Texnik konsultatsiya</li>
+                            <li><i class="fas fa-check text-success"></i> Uy yig'ish xizmati</li>
+                            <li><i class="fas fa-check text-success"></i> Kengaytirilgan kafolat</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary w-100 mt-3">Bog'lanish</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">Nima Uchun Tech House?</h2>
+                <p class="section-subtitle">Bizni tanlash uchun asoslar</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h5>Sifat Kafolati</h5>
+                        <p>Faqat yuqori sifatli va kafolatlangan mahsulotlar</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h5>Eng Yaxshi Narxlar</h5>
+                        <p>Raqobatbardosh narxlar va muntazam aksiyalar</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h5>Professional Jamoa</h5>
+                        <p>Tajribali mutaxassislardan maslahat va yordam</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="text-center">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <h5>Mijoz Qoniqishi</h5>
+                        <p>10,000+ mamnun mijozlar va yuqori reytinglar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i class="fas fa-house-laptop"></i> Tech House
+                    </h5>
+                    <p>Yuqori sifatli maishiy texnikalar va professional xizmat. Sizning uyingiz uchun eng yaxshi yechimlar.</p>
+                    <div class="social-links">
+                        <a href="#"><span class="visually-hidden">Instagram</span><i class="fab fa-facebook"></i></a>
+                        <a href="#"><span class="visually-hidden">f</span><i class="fab fa-instagram"></i></a>
+                        <a href="#"><span class="visually-hidden">t</span><i class="fab fa-telegram"></i></a>
+                        <a href="#"><span class="visually-hidden">y</span><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-title">Havolalar</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="categories.html">Kategoriyalar</a></li>
+                        <li><a href="products.html">Mahsulotlar</a></li>
+                        <li><a href="promotions.html">Aksiyalar</a></li>
+                        <li><a href="membership.html">A'zolik</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">Ma'lumot</h5>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Biz haqimizda</a></li>
+                        <li><a href="contact.html">Yetkazib berish</a></li>
+                        <li><a href="contact.html">Qaytarish siyosati</a></li>
+                        <li><a href="contact.html">Kafolat</a></li>
+                        <li><a href="contact.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">Bog'lanish</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Toshkent sh., Amir Temur ko'chasi 108</li>
+                        <li><i class="fas fa-phone"></i> +998 71 123 45 67</li>
+                        <li><i class="fas fa-envelope"></i> info@techhouse.uz</li>
+                        <li><i class="fas fa-clock"></i> Dush-Jum: 9:00 - 20:00</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="footer-copyright">&copy; 2025 Tech House. Barcha huquqlar himoyalangan.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fas fa-credit-card"></i>
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Mahsulot qidirish</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">.</button>
+                </div>
+                <div class="modal-body">
+                    <div class="input-group input-group-lg">
+                        <input type="text" class="form-control" placeholder="Mahsulot nomini kiriting...">
+                        <button class="btn btn-primary" type="button">
+                            <i class="fas fa-search"></i> Qidirish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
